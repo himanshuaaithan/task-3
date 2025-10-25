@@ -1,0 +1,480 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+.main {
+    height: 100%;
+    width: 100%;
+
+}
+
+.page-1 {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(33, 32, 32);
+    position: relative;
+    padding: 0px 20px;
+}
+
+.m1img {
+    height: 420px;
+    width: 480px;
+    position: absolute;
+    top: 35%;
+    left: 48%;
+    transform: translate(-50%);
+    /* background-color: rebeccapurple; */
+}
+
+.m1img img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+
+}
+
+.navbar {
+    height: 50px;
+    width: 100%;
+    padding: 12px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    height: 30px;
+    width: 170px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo h1 {
+    font-size: 25px;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.navcenter {
+    height: 40px;
+    width: 280px;
+    background-color: rgb(42, 41, 41);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    gap: 10px;
+}
+
+.navcenter a {
+    text-decoration: none;
+    color: white;
+    text-transform: capitalize;
+    font-weight: 600;
+
+    &:hover {
+        color: yellowgreen;
+        border-bottom: 2px solid yellowgreen;
+
+    }
+}
+
+.navright {
+    height: 40px;
+    width: 20%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 10px;
+}
+
+.navright h1 {
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    width: 130px;
+    font-size: 15px;
+    border-radius: 50px;
+    color: white;
+    border: 1px solid yellowgreen;
+    font-weight: 400;
+    cursor: pointer;
+    text-transform: capitalize;
+
+    &:hover {
+        background-color: yellowgreen;
+        color: black;
+        border: 1px solid white;
+    }
+}
+
+.navright i {
+    color: #fff;
+    cursor: pointer;
+    font-size: 23px;
+}
+
+.page1centertext {
+    height: auto;
+    width: 100%;
+    text-align: center;
+}
+
+.page1centertext h1 {
+    font-size: 85px;
+    font-weight: 100;
+    text-transform: capitalize;
+    color: #fff;
+    line-height: 1;
+}
+
+.page1centertext i {
+    color: yellowgreen;
+    font-weight: 900;
+
+}
+
+.page1centertext h2 {
+    font-size: 80px;
+    color: white;
+    line-height: 1;
+}
+
+.leftimg {
+    position: absolute;
+    height: 180px;
+    width: 250px;
+    /* background-color: antiquewhite; */
+    top: 30%;
+    left: 5%;
+    display: flex;
+    justify-content: center;
+
+    flex-direction: column;
+    gap: 10px;
+}
+
+.up {
+    height: 100px;
+    width: 100px;
+    background-color: rgb(59, 58, 60);
+    border-radius: 50%;
+
+}
+
+.up img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.dwon p {
+    color: rgb(131, 131, 131);
+}
+
+.righttext {
+    height: 220px;
+    width: 110px;
+    position: absolute;
+    color: white;
+    top: 40%;
+    right: 5%;
+
+    text-align: center;
+}
+
+.righttext h1 {
+    margin-top: 5px;
+}
+
+.righttext p {
+    margin-bottom: 10px;
+}
+
+.righttext span {
+    color: yellowgreen;
+}
+
+.arro {
+    background-image: url(arrow.png);
+    height: 150px;
+    width: 150px;
+    background-size: cover;
+    position: absolute;
+    left: 18%;
+    top: 25%;
+}
+
+
+.rightbottomimg {
+    height: 90px;
+    width: 90px;
+    background-color: rgb(59, 58, 58);
+    position: absolute;
+    bottom: 8%;
+    right: 6%;
+    border-radius: 50%;
+}
+
+.rightbottomimg img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.page2 {
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    padding: 40px 20px;
+    position: relative;
+
+}
+
+
+.page2-nav {
+    height: 50px;
+    width: 100%;
+    padding: 12px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.page2-navleft {
+    height: 100%;
+    width: 120px;
+
+    line-height: 1;
+
+}
+
+.page2-navleft h5 {
+    font-size: 15px;
+    text-transform: capitalize;
+    color: yellowgreen;
+}
+
+.page2-navleft h1 {
+    color: white;
+    font-weight: 400;
+}
+
+.page2navcenter {
+    color: white;
+
+}
+
+.page2navbtn {
+    height: 100%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 10px;
+}
+
+.page2navbtn button {
+    height: 40px;
+    width: 40px;
+    color: white;
+    background-color: black;
+    border: 1px solid white;
+    font-size: 30px;
+    border-radius: 5px;
+
+    &:hover {
+        background-color: white;
+        color: black;
+        cursor: pointer;
+    }
+}
+
+.herosecpage2 {
+    height: 90%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 90px;
+}
+
+.box1 {
+    height: 400px;
+    width: 200px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-direction: column;
+
+}
+
+.box2 {
+    height: 400px;
+    width: 300px;
+    background-color: black;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-direction: column;
+
+}
+
+.box3 {
+    height: 400px;
+    width: 300px;
+    background-color: black;
+
+}
+
+.card {
+    height: 250px;
+    width: 200px;
+    background-color: #2b2a2a;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    transition: all ease 0.5s;
+    &:hover{
+        cursor: pointer;
+        scale: 1.1;
+    }
+}
+
+.cardimg {
+    height: 90%;
+    width: 90%;
+    background-color: #f95808;
+    clip-path: polygon(0 0, 53% 0, 63% 11%, 100% 11%, 100% 100%, 0 100%);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    position: relative;
+}
+
+.card-text {
+    position: absolute;
+    background-color: #2b2a2a;
+    border-top-right-radius: 10px;
+    font-size: 15px;
+    left: 10px;
+    bottom: 11px;
+    height: 30px;
+    padding: 0px 10px;
+    color: #fff;
+    font-weight: 300;
+}
+
+.time {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 9px;
+    color: white;
+}
+
+.card img {
+    height: 80%;
+    width: 90%;
+    object-fit: cover;
+    border-radius: 10px;
+
+}
+
+.box1 button {
+    background-color: #2b2a2a;
+    padding: 5px 15px;
+    border: none;
+    box-shadow: 2px 2px 2px #f95808;
+    color: white;
+    border-radius: 5px;
+    transition: all ease 0.5s;
+      &:hover{
+
+        background-color: #f95808;
+        box-shadow: 2px 2px 2px #2b2a2a;
+        scale: 1.1;
+    }
+}
+
+.box2-cardimg {
+    height: 90%;
+    width: 90%;
+    background-color: #0973f4;
+    clip-path: polygon(0 0, 53% 0, 63% 11%, 100% 11%, 100% 100%, 0 100%);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    position: relative;
+}
+
+.box3-cardimg {
+    height: 90%;
+    width: 90%;
+    background-color: #1df409;
+    clip-path: polygon(0 0, 53% 0, 63% 11%, 100% 11%, 100% 100%, 0 100%);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    position: relative;
+}
+
+#box3btn{
+       background-color: #2b2a2a;
+    padding: 5px 15px;
+    border: none;
+    box-shadow: 2px 2px 2px #1df409;
+    color: white;
+    border-radius: 5px; 
+    cursor: pointer;
+     &:hover{
+        background-color: #1df409;
+        box-shadow: 2px 2px 2px #2b2a2a;
+    }
+}
+
+#box2btn{
+       background-color: #2b2a2a;
+    padding: 5px 15px;
+    border: none;
+    box-shadow: 2px 2px 2px #0973f4;
+    color: white;
+    border-radius: 5px; 
+    cursor: pointer;
+    
+    &:hover{
+        background-color: #0973f4;
+        box-shadow: 2px 2px 2px #2b2a2a;
+    }
+}
+.arro2 {
+    background-image: url(arrow.png);
+    height: 150px;
+    width: 150px;
+    background-size: cover;
+    position: absolute;
+    left: 15%;
+    top: 11%;
+}
+
